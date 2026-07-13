@@ -1,0 +1,26 @@
+# OS metadata files
+.DS_Store
+Thumbs.db
+
+# Developer test/mock files (not needed for Chrome Extension runtime)
+yok_test.html
+test.js
+
+# Local environment / IDE folders
+.vscode/
+.idea/
+
+# Node.js (in case of package manager usage)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python helper dependencies / caches (for generate_icons.py)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/

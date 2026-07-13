@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "YökLenti - YÖK Tez Arama/Filtreleme Asistanı",
+  "version": "1.0.0",
+  "description": "YÖK Ulusal Tez Merkezi için otomatik detay açıcı, gelişmiş filtreleme ve Excel/CSV dışa aktarım asistanı.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://tez.yok.gov.tr/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://tez.yok.gov.tr/UlusalTezMerkezi/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

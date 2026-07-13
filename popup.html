@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yöklenti - Ayarlar</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <div class="header">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" width="24" height="24">
+        <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/>
+        <path d="M11 18.87l-6-3.27v-3L11 16v2.87zm2 0V16l6-3.4v3l-6 3.27z"/>
+      </svg>
+      <span>Yöklenti</span>
+    </div>
+    <span class="status-badge">Aktif</span>
+  </div>
+
+  <!-- Content Section -->
+  <div class="content">
+    <div class="description">
+      YÖK Ulusal Tez Merkezi arama sonuçlarını zenginleştiren yardımcı asistanınız.
+    </div>
+
+    <!-- Setting Groups -->
+    <div class="settings-group">
+      <h3>Genel Ayarlar</h3>
+      
+      <!-- Toggle Switch for Auto Expand -->
+      <div class="setting-item">
+        <div class="setting-info">
+          <span class="setting-label">Otomatik Künye Açma</span>
+          <span class="setting-desc">Arama sonuçları yüklendiğinde tez detaylarını otomatik olarak genişletir.</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="setting-auto-expand">
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <!-- Export Settings -->
+      <div class="setting-item" style="align-items: center;">
+        <div class="setting-info">
+          <span class="setting-label">Dışa Aktarma Formatı</span>
+          <span class="setting-desc">Tezleri Excel uyumlu CSV formatında indirir.</span>
+        </div>
+        <select id="setting-export-format" class="custom-select">
+          <option value="csv">Excel (CSV)</option>
+          <option value="json">JSON Dosyası</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Feature highlights -->
+    <div class="features-box">
+      <h4>Neler Yapabilir?</h4>
+      <ul>
+        <li>🔍 Tez detaylarını tek tıkla topluca açar / kapatır.</li>
+        <li>⚡ Sonuç listesini üniversite, danışman, dil, yıla göre anında filtreler.</li>
+        <li>📥 Sonuçları Excel veya JSON formatında indirir.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <div class="footer" style="flex-direction: column; text-align: center; gap: 8px;">
+    <div style="font-size: 11px; font-style: italic; color: #64748b;">
+      "Yapabileceğiniz en büyük bağış, akademik çalışmalarınızı bilimin ışığında yürütmenizdir."
+    </div>
+    <div style="display: flex; gap: 10px; justify-content: center;">
+      <a href="https://tez.yok.gov.tr/UlusalTezMerkezi/" target="_blank" class="footer-link">Tez Merkezi'ne Git</a>
+      <span style="color: #cbd5e1">|</span>
+      <a href="mailto:odundoktoru@gmail.com" class="footer-link">İletişim</a>
+    </div>
+    <div class="credits">Yöklenti v1.0.0</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
